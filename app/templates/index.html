@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="h3 mb-3">Sprawdź pogodę i zaplanuj dzień</h1>
+
+<div class="input-group mb-4" style="max-width: 560px;">
+  <input id="search-input" type="search" class="form-control" placeholder="Wpisz miejscowość, np. Ełk" aria-label="Miejscowość">
+  <button id="search-btn" class="btn btn-primary" type="button">Szukaj</button>
+</div>
+
+<div id="results" class="row g-3">
+  <div class="col-12 text-body-secondary">Wyszukaj miejscowość, aby zobaczyć pogodę i rekomendacje aktywności.</div>
+</div>
+
+<p class="mt-4 small text-body-secondary">
+  Status API: <span id="api-status" class="badge text-bg-secondary">sprawdzanie…</span>
+</p>
+{% endblock %}
