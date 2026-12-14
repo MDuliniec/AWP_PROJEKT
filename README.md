@@ -62,6 +62,7 @@ Gałęzie: `main` (stabilna), `develop`, `feature/<nazwa>`. Zmiany przez Pull Re
 |---|---|---|
 | Jakub Górski | Dane pogodowe i Data Science | [@j4kubgorski](https://github.com/j4kubgorski) |
 | Mikołaj Duliniec | Użytkownik, aplikacja i interfejs | [@MDuliniec](https://github.com/MDuliniec) |
+| Karol Gryniewicz | #TODO: | [@LumineKuroko](https://github.com/LumineKuroko) |
 
 ### Jakub: dane pogodowe i Data Science
 - integracja z Open-Meteo (`app/services/open_meteo.py`)
@@ -76,16 +77,19 @@ Gałęzie: `main` (stabilna), `develop`, `feature/<nazwa>`. Zmiany przez Pull Re
 - obsługa błędów i komunikatów w interfejsie
 - prezentacja wyników Data Science w interfejsie (wykresy, interpretacja)
 
+## Karol:
+- TODO:
+
 ### Podział według etapów
 
-| Etap | Jakub | Mikołaj |
-|---|---|---|
-| 1. Analiza i projekt | Weryfikacja endpointów pogodowych i schematu `weather_snapshots`, wybór parametrów dla DS | Weryfikacja schematu `users`, `favorites`, `preferences`, szkic widoków, README |
-| 2. Backend i baza | `open_meteo.py`, `/locations/search`, `/weather/current`, `/weather/forecast`, schematy Pydantic | Pozostałe modele, `/auth/*`, hasła i JWT, `get_current_user` |
-| 3. Podstawowe funkcje | `/weather/compare`, `/weather/history`, zapis historii, obsługa awarii API (502) | CRUD ulubionych i preferencji, walidacja, kody HTTP |
-| 4. Frontend i integracja | Dopasowanie API do potrzeb UI, testy endpointów pogody | Logowanie, wyszukiwarka i widok pogody, ulubione, porównanie, formularze preferencji |
-| 5. Rozszerzenia i DS | `/recommendations`, `/analytics/forecast`, raporty i CSV | Dashboard, wykresy Chart.js, widoki rekomendacji i prognozy z interpretacją |
-| 6. Szlify i prezentacja | Dokumentacja API (Swagger), testy pytest, atrybucja Open-Meteo | Wygląd i ergonomia, komunikaty błędów, README i instrukcja uruchomienia |
+| Etap | Jakub | Mikołaj | Karol |
+|---|---|---|---|
+| 1. Analiza i projekt | Weryfikacja endpointów pogodowych i schematu `weather_snapshots`, wybór parametrów dla DS | Szkic widoków, README | Weryfikacja schematu `users`, `favorites`, `preferences` |
+| 2. Backend i baza | `open_meteo.py`, `/locations/search`, `/weather/current`, `/weather/forecast` | Pozostałe modele, `/auth/*`, hasła i JWT, `get_current_user` | Schematy Pydantic |
+| 3. Podstawowe funkcje | `/weather/compare`, `/weather/history` | CRUD ulubionych i preferencji, walidacja, kody HTTP | Zapis historii, obsługa awarii API (502) |
+| 4. Frontend i integracja | Dopasowanie API do potrzeb UI | Logowanie, wyszukiwarka i widok pogody, ulubione, porównanie, formularze preferencji | Testy endpointów pogody |
+| 5. Rozszerzenia i DS | `/recommendations`, `/analytics/forecast` | Dashboard, wykresy Chart.js, widoki rekomendacji i prognozy z interpretacją | Raporty i CSV |
+| 6. Szlify i prezentacja | Dokumentacja API (Swagger), atrybucja Open-Meteo | Wygląd i ergonomia, komunikaty błędów, README i instrukcja uruchomienia | Testy pytest |
 
 Wspólnie: prezentacja, demonstracja działania i uporządkowanie repozytorium.
 
