@@ -7,6 +7,6 @@ router = APIRouter(prefix="/api/analytics", tags=["Analityka i rekomendacje"])
 def recommendations(location_id: int, date: date):
     pass
 
-@router.get("/analytics/forecast")
+@router.get("/forecast")
 def analytics_forecast(location_id: int, parameter: str, days: int):
     pass
