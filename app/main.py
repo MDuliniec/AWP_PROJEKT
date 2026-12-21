@@ -12,7 +12,7 @@ from app.db.seed import seed_activities
 from app.db.session import SessionLocal, engine
 import app.models  # noqa: F401  (rejestracja modeli w metadanych)
 from app.routers import (
-    analytics, auth, favorites, health, locations, preferences, reports, weather,
+    activities, analytics, auth, favorites, health, locations, preferences, reports, weather,
 )
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -36,7 +36,7 @@ app = FastAPI(
 
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 
-for module in (health, auth, locations, favorites, weather, preferences, reports, analytics):
+for module in (health, auth, locations, favorites, weather, preferences, reports, analytics, activities):
     app.include_router(module.router)
 
 

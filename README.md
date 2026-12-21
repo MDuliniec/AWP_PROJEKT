@@ -101,4 +101,4 @@ Wspólnie: prezentacja, demonstracja działania i uporządkowanie repozytorium.
 ### Zasady współpracy
 - Gałęzie: `main` (stabilna), `develop`, `feature/<nazwa>`; zmiany przez Pull Requesty przeglądane przez drugą osobę.
 - Format odpowiedzi API uzgodniony i opisany w [docs/endpoints.md](docs/endpoints.md).
-- Do czasu podpięcia prawdziwych danych endpointy pogodowe mogą zwracać dane testowe (mock), aby frontend nie czekał na backend.
+- Do czasu podpięcia prawdziwych danych endpointy pogodowe mogą zwracać dane testowe, aby frontend nie czekał na backend.
